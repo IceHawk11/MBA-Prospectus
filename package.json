@@ -1,0 +1,17 @@
+{
+  "name": "ask-the-prospectus",
+  "private": true,
+  "version": "1.0.0",
+  "description": "RAG interface over the IMS CAT e-Prospectus: frontend, API and AI service",
+  "scripts": {
+    "dev": "concurrently -n ai,api,web -c magenta,cyan,green \"npm:dev:ai\" \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:ai": "node scripts/dev-ai.mjs",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

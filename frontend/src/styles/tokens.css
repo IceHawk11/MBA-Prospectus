@@ -1,0 +1,83 @@
+/* ===========================================================================
+   Design tokens — "console and paper"
+
+   The conversation runs on ink, the way the CAT computer-based test console
+   does. The prospectus itself always speaks on paper. That split is the whole
+   idea: machine surfaces are ink, document surfaces are newsprint, and the two
+   never borrow each other's colours.
+
+   Iris is lifted from the test console's "marked for review" state; marigold is
+   a highlighter stroke and is reserved for citations. Nothing else is accent.
+   =========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Ink — the console */
+  --ink-900: #0c0f1d;
+  --ink-850: #101426;
+  --ink-800: #141930;
+  --ink-700: #1a2039;
+  --ink-600: #222947;
+  --rule: #2a3151;
+  --rule-soft: #1d2340;
+
+  /* Type on ink */
+  --text: #e7e9f5;
+  --text-dim: #a3abc9;
+  --text-faint: #6d769b;
+
+  /* Iris — interaction, retrieval, "marked for review" */
+  --iris: #8779f2;
+  --iris-bright: #a397ff;
+  --iris-deep: #5b4fc0;
+  --iris-wash: rgb(135 121 242 / 14%);
+  --iris-line: rgb(135 121 242 / 38%);
+
+  /* Marigold — citations only */
+  --marigold: #f2b341;
+  --marigold-wash: rgb(242 179 65 / 16%);
+  --marigold-ink: #513706;
+
+  /* Signals */
+  --mint: #3fbf87;
+  --vermilion: #e4573d;
+
+  /* Paper — the document */
+  --paper: #e9e8e1;
+  --paper-shade: #dedcd2;
+  --paper-edge: #c9c7bb;
+  --paper-ink: #22231e;
+  --paper-dim: #5d5e54;
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque', 'Archivo', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Instrument Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', 'Consolas', monospace;
+
+  /* Utility label: the recurring mono eyebrow used across the interface */
+  --label-size: 0.6875rem;
+  --label-tracking: 0.13em;
+
+  /* Rhythm */
+  --rail-width: 78px;
+  --sources-width: 384px;
+  --reading-width: 46rem;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+
+  /* Depth */
+  --shadow-panel: 0 24px 60px -28px rgb(0 0 0 / 85%);
+  --shadow-paper: 0 1px 0 var(--paper-edge), 0 18px 32px -22px rgb(0 0 0 / 70%);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.28, 1);
+  --stamp: 260ms var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --stamp: 1ms linear;
+  }
+}
